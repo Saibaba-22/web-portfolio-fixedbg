@@ -1,0 +1,97 @@
+/* ===== BACKGROUND ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url('https://media.gettyimages.com/id/2150158640/vector/diamond-layers-abstract-depth-background.jpg?s=612x612&w=0&k=20&c=y2FyzE9ygKZL9h6kE3V11XJCRrBgcHRvc1Wfdgnya8s=');
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* ===== COMMON ===== */
+.section {
+    padding: 40px;
+    font-size: 18px;
+}
+
+.heading {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* ===== TEXT COLORS (change anytime) ===== */
+.name-text { color: black; }
+.summary-text { color: black; }
+.skill-text { color: black; }
+.project-text { color: black; }
+.contact-text { color: black; }
+
+/* ===== HERO ===== */
+.hero {
+    height: 33vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.hero h1 { margin: 10; font-size: 50px;}
+.hero p { margin: 5px; font-size: 20px}
+
+/* ===== SKILLS ===== */
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-box {
+    background: #e3f2fd; /* change */
+    padding: 10px 15px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* ===== PROJECTS ===== */
+.project-box {
+    background: #f1f8e9; /* change */
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.project-details {
+    display: none;
+    margin-top: 10px;
+}
+
+/* ===== CERTIFICATIONS ===== */
+.cert-box {
+    background: #fff3e0; /* change */
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.cert-image {
+    display: none;
+    margin-top: 10px;
+    max-width: 300px;
+}
+
+/* ===== CONTACT ===== */
+.contact {
+    background: #ede7f6; /* change */
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background: black;
+    color: white;
+}
